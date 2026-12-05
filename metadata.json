@@ -1,0 +1,8 @@
+{
+  "name": "Personal AI",
+  "description": "Assistente pessoal inteligente para produtividade, controle financeiro multimodal e gestão inteligente de reuniões e atas.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
